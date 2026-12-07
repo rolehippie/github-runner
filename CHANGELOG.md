@@ -1,5 +1,28 @@
 # Changelog
 
+## [2.27.0](https://github.com/rolehippie/github-runner/compare/v2.26.0...v2.27.0) (2026-12-07)
+
+* automated release update [skip ci] ([9a35e14](https://github.com/rolehippie/github-runner/commit/9a35e149c044ead46fda70c8441b8e31fbaf9379))
+* automated release update [skip ci] ([3414c3a](https://github.com/rolehippie/github-runner/commit/3414c3a0b9e2da989c467900eb3c60c4faeb7a93))
+* automated release update [skip ci] ([150e1e4](https://github.com/rolehippie/github-runner/commit/150e1e48294c3b46bd7db4004a243f0decab8dea))
+* automated release update [skip ci] ([fecbd43](https://github.com/rolehippie/github-runner/commit/fecbd43c7394235c28c886cfa3a2568fd1c8c950))
+* automated release update [skip ci] ([7fcee72](https://github.com/rolehippie/github-runner/commit/7fcee72ca9031326b347b08481231ff6e6b797f6))
+* automated release update [skip ci] ([d89a346](https://github.com/rolehippie/github-runner/commit/d89a3462c090583a02f4c00fe18a2df135d5ce28))
+* automated release update [skip ci] ([a780e2a](https://github.com/rolehippie/github-runner/commit/a780e2aeaad782468b3185c06ace5528f5fc656e))
+* automated release update [skip ci] ([1baabe7](https://github.com/rolehippie/github-runner/commit/1baabe7447263e54669d3cd1abe525b4eef468da))
+* automated release update [skip ci] ([d83beb6](https://github.com/rolehippie/github-runner/commit/d83beb64d0017cdc8f0e4316e71f1f00855d9a0c))
+* automated release update [skip ci] ([f35f4c3](https://github.com/rolehippie/github-runner/commit/f35f4c372a6bc96566a9fd91cad1e1131e9f8812))
+* automated release update [skip ci] ([c019cf3](https://github.com/rolehippie/github-runner/commit/c019cf3ff889af1d1be27523846bfb81634d91e2))
+* automated release update [skip ci] ([273c5ca](https://github.com/rolehippie/github-runner/commit/273c5ca8f07d2e3a0ade4b764a03f0e103d7ac46))
+
+### Features
+
+* extend arch detection list to all available values ([b833093](https://github.com/rolehippie/github-runner/commit/b833093c1d7a673dcfc5d1becae255a3ec4f37ff))
+
+### Dependencies
+
+* **mise:** update dependency prek to v0.5.3 ([6a7d6a9](https://github.com/rolehippie/github-runner/commit/6a7d6a9c25534345c06c0bb93905063e3ae37f4a))
+
 ## [2.26.0](https://github.com/rolehippie/github-runner/compare/v2.25.0...v2.26.0) (2026-09-07)
 
 ### Features
